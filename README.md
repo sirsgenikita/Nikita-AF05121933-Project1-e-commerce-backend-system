@@ -1,0 +1,1 @@
+An e-commerce backend is the server-side component of an online shopping platform that handles all core operations required to run the system efficiently and securely. It acts as the backbone of the application, managing data, processing requests, and ensuring smooth communication between different parts of the system.
